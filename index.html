@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0f3d36">
+  <meta name="description" content="Student portfolio of Radha Krishnan S, a first-year Electronics and Communication Engineering student at KPR Institute of Engineering and Technology.">
+  <title>Radha Krishnan S | ECE Student Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600&family=Space+Grotesk:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{--board:#0f3d36;--copper:#b8692e;--gold:#f0bd72;--ink:#17302c;--muted:#53685f;--bg:#f4f7f5;--line:#cfddd6}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "IBM Plex Sans",system-ui,sans-serif}
+a{color:#955220}a:focus-visible{outline:3px solid var(--copper);outline-offset:3px}
+h1,h2,h3,.brand{font-family:"Space Grotesk",system-ui,sans-serif}
+.wrap{width:min(1000px,calc(100% - 32px));margin:auto}
+header{background:var(--board);color:#fff}
+.nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;padding:18px 0;border-bottom:1px solid #2b5a50}
+.nav a{color:#d5e6df;text-decoration:none}.brand{font-weight:700}.nav-links{display:flex;flex-wrap:wrap;gap:16px}
+.hero{padding:64px 0;background:radial-gradient(#2f6a5c 1.5px,transparent 2px) 0 0/28px 28px}
+h1{font-size:clamp(2.6rem,8vw,5rem);line-height:1.05;margin:0 0 14px}
+.hero-sub{font-size:1.2rem;margin:0}.hero-school{color:#b9d3ca;margin:4px 0 28px}
+.actions,.profile-links,.cert-links{display:flex;flex-wrap:wrap;gap:12px}
+.button{padding:11px 18px;border-radius:6px;text-decoration:none;font-weight:600;border:2px solid var(--gold)}
+.button-primary{background:var(--gold);color:var(--board)}.button-outline{color:#fff}
+main{padding:48px 0}section{margin-bottom:56px;scroll-margin-top:20px}
+.section-head{color:var(--board);font-size:1.6rem;margin:0 0 20px;padding-bottom:8px;border-bottom:2px solid var(--line);position:relative}
+.section-head:after{content:"";position:absolute;left:0;bottom:-6px;width:56px;height:10px;background:radial-gradient(circle at right,var(--copper) 5px,transparent 6px),linear-gradient(var(--copper),var(--copper)) left/48px 2px no-repeat}
+.intro{max-width:72ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:16px}
+.card{background:#fff;border:1px solid var(--line);border-radius:8px;padding:20px}
+.card h3{margin:0 0 8px;line-height:1.35;color:var(--board)}.card p{margin:0 0 10px;color:var(--muted)}
+.tag{display:inline-block;background:#e6efea;border-radius:4px;padding:3px 9px;margin:3px 4px 0 0;font-size:.82rem}
+.award{display:block;color:#955220;font-weight:600;margin-bottom:8px}
+.date{color:var(--muted);font-size:.85rem}
+.profile-links a,.cert-links a{font-weight:600}
+.footer{background:var(--board);color:#d5e6df;padding:24px 0}.footer a{color:var(--gold)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#top">Radha Krishnan S</a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#certificates">Certificates</a><a href="#activities">Activities</a>
+      </nav>
+    </div>
+    <div class="hero" id="top">
+      <div class="wrap hero-inner">
+        <h1>Radha Krishnan S</h1>
+        <p class="hero-sub">First-Year B.E. Electronics and Communication Engineering Student</p>
+        <p class="hero-school">KPR Institute of Engineering and Technology, Department of ECE</p>
+        <div class="actions">
+          <a class="button button-primary" href="#projects">View my projects</a>
+          <a class="button button-outline" href="Radha_Krishnan_Student_Portfolio.pdf">Download portfolio PDF</a>
+        </div>
+      </div>
+    </div>
+  </header>
+  <main class="wrap">
+    <section id="about">
+      <h2 class="section-head">About me</h2>
+      <div class="intro">
+        <p>I am from Namakkal, and I completed my schooling at Vidhya Nikethan, Rasipuram. I am currently a first-year B.E. ECE student at KPR Institute of Engineering and Technology, interested in practical electronics, sensor-based projects, and programming. I am building foundational skills in C, C++, and Python through coursework and hands-on project work.</p>
+        <div class="profile-links">
+          <a href="https://github.com/RadhaKrishnan-30" target="_blank" rel="noopener noreferrer">GitHub profile</a>
+          <a href="https://www.linkedin.com/in/radhakrishnanshanmugam" target="_blank" rel="noopener noreferrer">LinkedIn profile</a>
+        </div>
+      </div>
+    </section>
+    <section id="projects">
+      <h2 class="section-head">Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Automatic Street Light</h3>
+          <p>An electronics project focused on automatic street-light operation and reducing the need for manual switching.</p>
+          <span class="award">First prize, class-level project expo</span><div class="cert-links"><a href="assets/certificates/project-expo-first-prize.pdf">View award certificate</a></div>
+        </article>
+        <article class="card">
+          <h3>Automatic Gas Detection Sensor</h3>
+          <p>A gas leakage detection and alarm system built by a five-member team for the Fusion Hackathon.</p>
+          <span class="tag">Arduino UNO</span><span class="tag">MQ-2 sensor</span><span class="tag">16x2 I2C LCD</span><span class="tag">LED and buzzer</span><div class="cert-links"><a href="https://github.com/RadhaKrishnan-30/Automatic-gas-detector">View code on GitHub</a></div>
+        </article>
+      </div>
+    </section>
+    <section id="skills">
+      <h2 class="section-head">Skills and interests</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Programming</h3>
+          <span class="tag">Basic C</span><span class="tag">Basic Python</span><span class="tag">C++ fundamentals</span>
+        </article>
+        <article class="card">
+          <h3>Foundations</h3>
+          <span class="tag">Logical and analytical thinking</span><span class="tag">Mathematical problem-solving</span><span class="tag">Basic computer knowledge</span>
+        </article>
+      </div>
+    </section>
+    <section id="certificates">
+      <h2 class="section-head">Certificates and workshops</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="cert-title"><h3>CCNA: Introduction to Networks</h3><span class="date">28 Sep 2026</span></div>
+          <p>Cisco Networking Academy through ICTGlobal.</p>
+          <div class="cert-links"><a href="assets/certificates/ccna-introduction-to-networks.pdf">View certificate</a></div>
+        </article>
+        <article class="card">
+          <div class="cert-title"><h3>Introduction to IoT and Digital Transformation</h3><span class="date">15 Nov 2026</span></div>
+          <p>Cisco Networking Academy.</p>
+          <div class="cert-links"><a href="assets/certificates/introduction-to-iot.pdf">View certificate</a></div>
+        </article>
+        <article class="card">
+          <h3>Introduction to Modern AI</h3>
+          <p>Course listed in my student profile.</p>
+        </article>
+        <article class="card">
+          <h3>MATLAB Onramp</h3>
+          <p>Course listed in my student profile.</p>
+        </article>
+        <article class="card">
+          <div class="cert-title"><h3>FOC Workshop: Sensored PMSM Field-Oriented Control Motor Drive</h3><span class="date">22 Dec 2026</span></div>
+          <p>Two-day workshop at the Centre for Automotive Embedded Engineering (CAEE); workshop assessment passed.</p>
+          <div class="cert-links"><a href="assets/certificates/caee-foc-workshop.png">View participation certificate</a></div>
+        </article>
+        <article class="card">
+          <div class="cert-title"><h3>CAN Workshop: CAN/CAN-FD Communication &amp; Safety</h3><span class="date">22 Dec 2026</span></div>
+          <p>Two-day workshop at CAEE; workshop assessment passed.</p>
+          <div class="cert-links"><a href="assets/certificates/caee-can-workshop.png">View participation certificate</a></div>
+        </article>
+      </div>
+    </section>
+    <section id="activities">
+      <h2 class="section-head">Activities and recognition</h2>
+      <div class="grid">
+        <article class="card">
+          <h3>Fusion Hackathon</h3>
+          <p>Participated in the Fusion Hackathon.</p>
+        </article>
+        <article class="card">
+          <h3>Hands-Only CPR awareness</h3>
+          <p>American Heart Association participation certificate. The certificate states this is not a certifying or credentialing course. Date shown: 10/8/2026.</p>
+          <div class="cert-links"><a href="assets/certificates/hands-only-cpr-participation.pdf">View participation certificate</a></div>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="wrap">Radha Krishnan S · ECE Student Portfolio · <a href="https://github.com/RadhaKrishnan-30" target="_blank" rel="noopener noreferrer">GitHub</a> · <a href="https://www.linkedin.com/in/radhakrishnanshanmugam" target="_blank" rel="noopener noreferrer">LinkedIn</a></div>
+  </footer>
+</body>
+</html>
+
